@@ -45,27 +45,27 @@ portfolio/
 
 ### Installation
 
-1. Clone the repository:
+1. Cloned the repository:
 ```bash
 git clone https://github.com/yourusername/portfolio.git
 cd portfolio
 ```
 
-2. Install dependencies:
+2. Installed dependencies:
 ```bash
 npm install
 # or
 yarn install
 ```
 
-3. Run the development server:
+3. Ran the development server:
 ```bash
 npm run dev
 # or
 yarn dev
 ```
 
-4. Open [http://localhost:3000](http://localhost:3000) in your browser
+4. Opened [http://localhost:3000](http://localhost:3000) in your browser
 
 ## 📝 Customization
 
@@ -107,8 +107,8 @@ MIT License - feel free to use this template for your own portfolio!
 
 **Prajwal Agrawal**
 
-- GitHub: [@yourusername](https://github.com/yourusername)
-- LinkedIn: [Prajwal Agrawal](https://linkedin.com/in/yourusername)
+- GitHub: [@Praz-ctrl](https://github.com/yourusername)
+- LinkedIn: [prajwal-agrawal-5b7009385](https://linkedin.com/in/prajwal-agrawal-5b7009385)
 ```
 
 ---
